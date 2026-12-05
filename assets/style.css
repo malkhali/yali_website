@@ -537,6 +537,30 @@ footer {
   color: var(--secondary) !important;
 }
 
+/* ===============================
+   Echo nav badge — sets Echo apart from the
+   MSP service links (Services/About/Contact):
+   it's a separate product YALI makes, not an
+   IT service in the lineup.
+================================ */
+.nav-echo {
+  margin-left: 16px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(79,70,229,0.2), rgba(6,182,212,0.2));
+  border: 1px solid rgba(79,70,229,0.4);
+  color: white !important;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.88rem;
+  white-space: nowrap;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.nav-echo:hover {
+  border-color: var(--secondary);
+  background: linear-gradient(135deg, rgba(79,70,229,0.32), rgba(6,182,212,0.32));
+}
+
 /* Hide old portal banner */
 .portal-banner { display: none; }
 
